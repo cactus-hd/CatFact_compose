@@ -20,7 +20,7 @@
 
 <div align="center">
   <img src="app/src/main/res/drawable/catbox.png" width="120" alt="Catbox Icon"/>
-    <img src="Skreenup_1795621863079" width="120" alt="Catbox Icon"/>
+    <img src="screenshot.png" width="120" alt="Catbox Icon"/>
 </div>
 
 ---
