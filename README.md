@@ -19,8 +19,7 @@
 **CatFact** is a retro pixel-styled Android application built with **Jetpack Compose** and modern Android standards. It fetches random, fascinating cat trivia from the Cat Facts API and presents them with nostalgic pixel typography, vibrant colors, and animated GIFs! 🐾
 
 <div align="center">
-  <img src="app/src/main/res/drawable/catbox.png" width="120" alt="Catbox Icon"/>
-    <img src="screenshot.png" width="120" alt="Catbox Icon"/>
+    <img src="screenshot.png" width="880" alt="Catbox Icon"/>
 </div>
 
 ---
@@ -71,5 +70,6 @@
 ## ⭐ Show Your Support
 
 If you enjoyed this project, please give it a **⭐ Star** on GitHub!
+<img src="app/src/main/res/drawable/catbox.png" width="120" alt="Catbox Icon"/>
 
 
